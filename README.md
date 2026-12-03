@@ -3,8 +3,6 @@
 **I make AI run on real hardware, in real places.** From GPU kernels to field deployments to the
 devices people actually hold. Based in the Netherlands · [occelli.nl](https://occelli.nl)
 
-Open to **forward-deployed** and **hardware + AI** engineering roles.
-
 ---
 
 ### 🤖 Robotics & embodied AI
