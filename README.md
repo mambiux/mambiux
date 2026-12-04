@@ -5,6 +5,12 @@ devices people actually hold. Based in the Netherlands · [occelli.nl](https://o
 
 ---
 
+### ⭐ [LLAMA.CPP-ROCm](https://github.com/mambiux/LLAMA.CPP-ROCm)
+[![stars](https://img.shields.io/github/stars/mambiux/LLAMA.CPP-ROCm?style=flat&color=00e8fc)](https://github.com/mambiux/LLAMA.CPP-ROCm/stargazers)
+
+Step-by-step guide to running llama.cpp on AMD Ryzen APUs with ROCm: driver setup, build flags and
+performance tuning for local LLM inference.
+
 ### 🤖 Robotics & embodied AI
 - **Phones as the body of an assistant.** Rooted Android phones as ears, voice and face for a model
   running elsewhere, plus a round ESP32 display that streams live agent status.
@@ -24,7 +30,6 @@ devices people actually hold. Based in the Netherlands · [occelli.nl](https://o
   ![before/after](https://raw.githubusercontent.com/mambiux/p104-coding-agent-inference/main/docs/before-after.svg)
 - **Self-hosted AI platform.** My own distributed inference setup: model routing, a voice pipeline
   and agent memory, running on hardware I own.
-- [LLAMA.CPP-ROCm](https://github.com/mambiux/LLAMA.CPP-ROCm): llama.cpp on AMD APUs with ROCm.
 - [Awesome-HPT520](https://github.com/mambiux/Awesome-HPT520): a 6 W thin client turned x86 cyberdeck.
 
 `Python` · `C / C++` · `CUDA` · `llama.cpp` · `Rust` · `Linux` · `Android` · `ESP32 / Arduino` ·
