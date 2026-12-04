@@ -25,7 +25,6 @@ Turning a 6 W HP t520 thin client into a battery-powered x86 cyberdeck.
 ### 🤖 Robotics & embodied AI
 - **Phones as the body of an assistant.** Rooted Android phones as ears, voice and face for a model
   running elsewhere, plus a round ESP32 display that streams live agent status.
-- [LUMINA-TFT](https://github.com/mambiux/LUMINA-TFT): Arduino TFT status display for an AI rack.
 
 ### 🔍 Reverse engineering
 - **Camera revived on open firmware.** An abandoned HiSilicon IP camera brought back on OpenIPC by
